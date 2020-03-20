@@ -1,3 +1,6 @@
+创建日期：2020/03/20
+修改日期：2020/03/20
+
 ## 参数设定
 文件名：MicrobialGA.m
 ### ESN参数设定
@@ -21,3 +24,22 @@ config.error_to_check = 'train&val&test';       % printed error includes all thr
 ``` matlab
 config.dataset = 'narma_10';                    % Task to evolve for[测试数据集]
 ```
+
+## 构建储层
+本案例通过创建单储层结构学习如何构建储层结构
+```
+文件夹目录：
+_Template Reservoir
+---- _assess_ReservoirName_.m     [储存状态]
+---- _create_ReservoirName_.m     [定义参数]
+---- _mutate_ReservoirName_.m     [变异]
+---- _recomb_ReservoirName_.m     [交叉]
+```
+### 定义参数[CreateROR]
+输入权重、泄漏率
+```
+
+
+
+```
+
