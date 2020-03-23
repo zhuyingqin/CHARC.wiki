@@ -41,6 +41,8 @@ _Template Reservoir
 
 ```
 [collectRPRStates.m]
+- teacher_forcing: 使用来自先验数据作为神经网络输入
+- free-running: t-1的输入作为t的输出
 ```
 
 ```
