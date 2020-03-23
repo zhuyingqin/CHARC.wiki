@@ -35,11 +35,12 @@ _Template Reservoir
 ---- _mutate_ReservoirName_.m     [变异]
 ---- _recomb_ReservoirName_.m     [交叉]
 ```
-### 定义参数[CreateROR]
-输入权重、泄漏率
+### 定义参数
+[CreateROR.m]
 ```
 
-
-
+```
+[collectRPRStates.m]
 ```
 
+```
