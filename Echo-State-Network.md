@@ -44,8 +44,10 @@ _Template Reservoir
 - teacher_forcing: 使用来自先验数据作为神经网络输入
 - free-running: t-1的输入作为t的输出
 
-$$ \alpha $$
+### 测试函数
+[testReservooir.m]
+``` matlab
+train_states = config.assessFcn(individual,config.train_input_sequence,config,config.train_output_sequence);  % 状态矩阵
+val_states = config.assessFcn(individual,config.val_input_sequence,config,config.val_output_sequence);        % 状态矩阵
 
-```
-x{i}(n,:) = x{i}(n,:) + ((individual.W{i,k}*individual.W_scaling(i,k))*states{k}(n-1,:)')';
 ```
