@@ -9,4 +9,4 @@ collectRoRStates代码解析
 ```
 states  % 输入序列长度*节点数  input_sequence * num_nodes  
 ```
-![1](http://latex.codecogs.com/svg.latex?\int_a^bf(x)\ dx)
+![](http://latex.codecogs.com/svg.latex?x(t))
